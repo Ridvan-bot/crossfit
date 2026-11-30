@@ -163,10 +163,16 @@ export default async function WorkoutsPage() {
                     className={
                       w.status === "done"
                         ? "text-teal-300/90"
-                        : "text-stone-400"
+                        : w.status === "skipped"
+                          ? "text-stone-500"
+                          : "text-stone-400"
                     }
                   >
-                    {w.status === "done" ? "Genomfört" : "Planerat"}
+                    {w.status === "done"
+                      ? "Genomfört"
+                      : w.status === "skipped"
+                        ? "Hoppat över"
+                        : "Planerat"}
                   </span>
                   {w.scheduled_date ? ` · ${w.scheduled_date}` : ""}
                 </p>
