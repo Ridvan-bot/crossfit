@@ -45,7 +45,7 @@ export type Workout = {
   title: string;
   pass_number: number | null;
   scheduled_date: string | null;
-  status: "planned" | "done";
+  status: "planned" | "done" | "skipped";
   equipment_notes: string | null;
   notes: string | null;
   workout_sections?: WorkoutSection[];

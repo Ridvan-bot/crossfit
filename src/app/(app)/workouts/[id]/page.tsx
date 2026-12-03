@@ -117,6 +117,7 @@ export default async function WorkoutDetailPage({ params }: Props) {
           >
             <option value="planned">planned</option>
             <option value="done">done</option>
+            <option value="skipped">skipped</option>
           </select>
           <textarea
             name="notes"

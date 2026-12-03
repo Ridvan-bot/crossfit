@@ -2,11 +2,11 @@
 
 ## 1) Snabbstatus
 
-- Senast uppdaterad: 2026-11-17
+- Senast uppdaterad: 2026-11-30
 - Övergripande mål: CrossFit-app på Vercel med Supabase (pass, timer, logg, mål).
-- Nuvarande läge: Robin frisk igen. Block 5 klar (#017–#019). #019 EMOM för lätt (RPE 2). Block 6 planerat: #020–#024 med varierad warmup.
+- Nuvarande läge: #020 och #021 loggade. #022 (Helen-skalat) hoppad över. Nästa är #023 (OHS + Hang Power Snatch, ingen metcon).
 - Nästa steg:
-  - Kör #020 (DL-våg + chipper) som första pass tillbaka.
+  - Kör #023.
 
 ## 2) Miljö och kontext
 
@@ -18,6 +18,11 @@
 - Utrustning: skivstång + vikter, KB 20 kg, DB 15 kg, AbMat, hopprep (sätts i appen under Profil)
 
 ## 3) Genomfört
+
+### 2026-11-30 - Pass #022 hoppad över
+
+- #022 (Helen-skalat: lunge, KB Swing, Push-up) ska inte köras. Status `skipped`, ingen sessionlogg.
+- Nästa planerade pass är #023 (Overhead Squat + Hang Power Snatch, ingen metcon).
 
 ### 2026-11-17 - Egna AI-nycklar (BYOK) på profilen
 

@@ -21,7 +21,7 @@ export type SeedWorkout = {
   title: string;
   pass_number: number;
   scheduled_date: string | null;
-  status: "planned" | "done";
+  status: "planned" | "done" | "skipped";
   equipment_notes?: string;
   notes?: string;
   sections: SeedSection[];
@@ -1145,10 +1145,10 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
     title: "WOD #022",
     pass_number: 22,
     scheduled_date: null,
-    status: "planned",
+    status: "skipped",
     equipment_notes: "KB 20 · ingen hopprep",
     notes:
-      "Block 6 vecka 3 – WOD-dag. Helen-struktur (CrossFit.com 261109) skalad hemma: lunge istället för löpning, Push-up istället för pull-up. Tätare än #019 (RPE 2).",
+      "Block 6 vecka 3 – WOD-dag. Helen-struktur (CrossFit.com 261109) skalad hemma: lunge istället för löpning, Push-up istället för pull-up. Tätare än #019 (RPE 2). Hoppad över 2026-11-30 — nästa pass är #023.",
     sections: [
       {
         kind: "warmup",
