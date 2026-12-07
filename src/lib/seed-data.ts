@@ -1,4 +1,4 @@
-/** Seed payload mirroring loggade + planerade WOD:er (#001–#016 historik, #021–#024 block 6). */
+/** Seed payload mirroring loggade + planerade WOD:er (#001–#016 historik, #021–#024 block 6, #025–#029 block 7). */
 
 export type SeedMovement = {
   name: string;
@@ -1272,6 +1272,260 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
         movements: [
           { name: "Thruster", detail: "5-4-3-2-1", suggested_weight_kg: 30 },
           { name: "Push-up", detail: "8 efter varje rond" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "WOD #025",
+    pass_number: 25,
+    scheduled_date: "2026-12-11",
+    status: "planned",
+    equipment_notes: "Stång · ingen hopprep",
+    notes:
+      "Block 7 vecka 1 – Clean-styrka, ingen metcon. #021 ägde 2×6 @ 40 och AMRAP:en var RPE 8, så lyftet är hela passet. 45 kg är nästa skivhopp (inga 2,5). Push Press @ 40 under loggade 42.",
+    sections: [
+      {
+        kind: "warmup",
+        label: "Warmup",
+        format_label: "WARMUP · TAR CA 8 MIN · FRONT-RACK",
+        estimated_minutes_min: 8,
+        estimated_minutes_max: 8,
+        coaching_tip:
+          "Clean-dag. Ingen hopprep. Öppna handleder och höfter innan stången blir tung.",
+        movements: [
+          { name: "Air Squat", detail: "10 × 2" },
+          {
+            name: "Walking Lunge",
+            detail: "8 / ben, armar i front-rack (tomt)",
+          },
+          {
+            name: "Tom stång",
+            detail: "5 Deadlift + 5 Hang Power Clean + 5 Front Squat",
+          },
+        ],
+      },
+      {
+        kind: "strength",
+        label: "Styrka",
+        format_label: "STYRKA · VILA UT · INGEN KLOCKA:",
+        estimated_minutes_min: 20,
+        estimated_minutes_max: 25,
+        coaching_tip:
+          "Vila ut. Först 2 reps × 3 @ 40. Sen 2 reps × 3 @ 45 bara om 40 var snabb och armbågarna höga — annars stanna på 40. Push Press: 3 reps × 4 @ 40, lås ut.",
+        movements: [
+          { name: "Hang Power Clean", detail: "2 × 3", suggested_weight_kg: 40 },
+          { name: "Hang Power Clean", detail: "2 × 3", suggested_weight_kg: 45 },
+          { name: "Push Press", detail: "3 × 4", suggested_weight_kg: 40 },
+        ],
+      },
+    ],
+  },
+  {
+    title: "WOD #026",
+    pass_number: 26,
+    scheduled_date: "2026-12-18",
+    status: "planned",
+    equipment_notes: "Stång · KB 20 · ingen hopprep",
+    notes:
+      "Block 7 vecka 2 – WOD-dag. 12-9-6 med stigande vikt, från CrossFit.com 261205/261118, skalat hemma utan löpning, box, rig eller hopprep. Push-up bara 6/rond så de inte stjäl passet som i #021 (RPE 8) och #024.",
+    sections: [
+      {
+        kind: "warmup",
+        label: "Warmup",
+        format_label: "WARMUP · 2 VARV · ENGINE",
+        estimated_minutes_min: 8,
+        estimated_minutes_max: 8,
+        coaching_tip:
+          "WOD-dag. Ingen hopprep. Höj pulsen utan att trötta ut — sen 1–2 lätta set Hang Power Clean @ 30 och några KB Swing.",
+        movements: [
+          { name: "Rask marsch", detail: "90 sek / varv" },
+          { name: "Bear Crawl", detail: "8 steg fram + 8 bak / varv" },
+          { name: "Air Squat", detail: "10 / varv" },
+          { name: "Inchworm + Push-up", detail: "4 / varv" },
+        ],
+      },
+      {
+        kind: "metcon",
+        label: "WOD",
+        format_label: "FOR TIME · 12-9-6 HPC · 30/35/40 KG · MAX 12 MIN:",
+        estimated_minutes_min: 12,
+        estimated_minutes_max: 12,
+        timer_preset_sec: 720,
+        coaching_tip:
+          "12 Hang Power Clean @ 30 + 12 KB Swing + 6 Push-up, sen 9 @ 35 + 9 swing + 6 Push-up, sen 6 @ 40 + 6 swing + 6 Push-up. Bryt 40 i dubblar, inte singles. Push-up i ett set. Sikta under 10 min. Logga tid.",
+        movements: [
+          {
+            name: "Hang Power Clean",
+            detail: "12 @ 30, sen 9 @ 35, sen 6 @ 40",
+            suggested_weight_kg: 40,
+          },
+          {
+            name: "Kettlebell Swing",
+            detail: "12, sen 9, sen 6 rysk",
+            suggested_weight_kg: 20,
+          },
+          { name: "Push-up", detail: "6 varje rond" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "WOD #027",
+    pass_number: 27,
+    scheduled_date: "2026-12-25",
+    status: "planned",
+    equipment_notes: "Stång · ingen hopprep",
+    notes:
+      "Block 7 vecka 3 – Snatch. #023 var RPE 4, HPS landade på 30 (inte 35) och uppvärmningen räckte inte för lederna. Längre ledprep, sedan kort press så dagen inte bara är lätt teknik. Ingen metcon.",
+    sections: [
+      {
+        kind: "warmup",
+        label: "Warmup",
+        format_label: "WARMUP · TAR CA 10 MIN · OVERHEAD + LEDER",
+        estimated_minutes_min: 10,
+        estimated_minutes_max: 10,
+        coaching_tip:
+          "Snatch-dag. Ingen hopprep. #023: ta tid i höfter, axlar, handleder och anklar innan tom stång. Lås ut armbågarna.",
+        movements: [
+          {
+            name: "Mobilitet",
+            detail: "Höfter, axlar, handleder, anklar — långsammare än #023",
+          },
+          { name: "Inchworm", detail: "5" },
+          { name: "Good Morning", detail: "8 tom stång, snatch-grepp" },
+          {
+            name: "Tom stång",
+            detail: "5 Hang Power Snatch + 5 Overhead Squat + 5 Sots Press",
+          },
+        ],
+      },
+      {
+        kind: "technique",
+        label: "Teknik",
+        format_label: "TEKNIK · TAR CA 12 MIN · VILA UT:",
+        estimated_minutes_min: 12,
+        estimated_minutes_max: 12,
+        coaching_tip:
+          "OHS: 3 reps × 5 @ 25, paus 1 sek i botten. Driver stången fram — tillbaka till 20. HPS: 2 reps × 5 @ 30, vikten du lyfte #023. Inte 35 idag.",
+        movements: [
+          { name: "Overhead Squat", detail: "3 × 5", suggested_weight_kg: 25 },
+          { name: "Hang Power Snatch", detail: "2 × 5", suggested_weight_kg: 30 },
+        ],
+      },
+      {
+        kind: "strength",
+        label: "Styrka",
+        format_label: "STYRKA · VILA UT · INGEN KLOCKA:",
+        estimated_minutes_min: 10,
+        estimated_minutes_max: 12,
+        coaching_tip:
+          "Shoulder Press: 3 reps × 4 @ 30. Sista setet 35 kg bara om set 3 låser rakt. Vila ut.",
+        movements: [
+          { name: "Shoulder Press", detail: "3 × 4", suggested_weight_kg: 30 },
+        ],
+      },
+    ],
+  },
+  {
+    title: "WOD #028",
+    pass_number: 28,
+    scheduled_date: "2027-01-01",
+    status: "planned",
+    equipment_notes: "Stång · ingen hopprep",
+    notes:
+      "Block 7 vecka 4 – Deadlift. #020: 70 kg och chipper klar på 2:45. Vågen är hela passet, ingen metcon. Varje set ska räknas (CrossFit.com 261202), teknik före max. Ingen 75.",
+    sections: [
+      {
+        kind: "warmup",
+        label: "Warmup",
+        format_label: "WARMUP · TAR CA 8 MIN · HINGE",
+        estimated_minutes_min: 8,
+        estimated_minutes_max: 8,
+        coaching_tip:
+          "Deadlift-dag. Ingen hopprep. Neutral rygg före varje drag.",
+        movements: [
+          { name: "Good Morning", detail: "8 × 2 tom stång" },
+          { name: "Air Squat", detail: "10" },
+          {
+            name: "Tom stång",
+            detail: "5 Deadlift + 5 Sumo Deadlift + 5 Hang Power Clean",
+          },
+        ],
+      },
+      {
+        kind: "strength",
+        label: "Styrka",
+        format_label: "STYRKA · 2 VÅGOR · 5-3-1 · VILA UT:",
+        estimated_minutes_min: 20,
+        estimated_minutes_max: 25,
+        coaching_tip:
+          "Två likadana vågor: 5 @ 60, 3 @ 65, 1 @ 70. Vila ut. 70 ska vara ett rent singel. Rundar ryggen — avbryt vågen. Ingen 75.",
+        movements: [
+          {
+            name: "Deadlift",
+            detail: "2 vågor: 5 @ 60 · 3 @ 65 · 1 @ 70",
+            suggested_weight_kg: 70,
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "WOD #029",
+    pass_number: 29,
+    scheduled_date: "2027-01-08",
+    status: "planned",
+    equipment_notes: "Stång · KB 20 · ingen hopprep",
+    notes:
+      "Block 7 vecka 5 – Front Squat + kort Thruster-WOD. FS har stått på 3×4 @ 50. Nästa hopp är 55. #024: Thruster @ 30 kändes lätt för att push-ups tog tiden — idag är thrustern 35 och push-ups borta. Format: tunga tripplar som CrossFit.com 261117, sedan kort For Time.",
+    sections: [
+      {
+        kind: "warmup",
+        label: "Warmup",
+        format_label: "WARMUP · TAR CA 8 MIN · TOM STÅNG",
+        estimated_minutes_min: 8,
+        estimated_minutes_max: 8,
+        coaching_tip:
+          "Lugn. Ingen hopprep. Tom stång — dagens tunga lyft byggs i arbetet.",
+        movements: [
+          { name: "Air Squat", detail: "10 × 2" },
+          {
+            name: "Mobilitet",
+            detail: "Höfter / axlar / handleder / anklar",
+          },
+          {
+            name: "Tom stång",
+            detail:
+              "5 Deadlift + 5 Hang Power Clean + 5 Front Squat + 5 Shoulder Press",
+          },
+        ],
+      },
+      {
+        kind: "strength",
+        label: "Styrka",
+        format_label: "STYRKA · VILA UT:",
+        estimated_minutes_min: 12,
+        estimated_minutes_max: 15,
+        coaching_tip:
+          "Front Squat: 3 reps × 4 @ 55. Vila minst 2 min. Tappar du armbågar eller djup på set 1, gör resten på 50.",
+        movements: [
+          { name: "Front Squat", detail: "3 × 4", suggested_weight_kg: 55 },
+        ],
+      },
+      {
+        kind: "metcon",
+        label: "WOD",
+        format_label: "FOR TIME · 3 ROUNDS · MAX 8 MIN:",
+        estimated_minutes_min: 8,
+        estimated_minutes_max: 8,
+        timer_preset_sec: 480,
+        coaching_tip:
+          "3 varv: 6 Thruster @ 35, 10 Hollow Rock, 10 KB Swing. 35 ska kännas. Måste du singla varje thruster, gå ner till 30. Logga tid.",
+        movements: [
+          { name: "Thruster", detail: "6", suggested_weight_kg: 35 },
+          { name: "Hollow Rock", detail: "10" },
+          { name: "Kettlebell Swing", detail: "10 rysk", suggested_weight_kg: 20 },
         ],
       },
     ],
