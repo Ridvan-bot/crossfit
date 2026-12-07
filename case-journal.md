@@ -2,11 +2,11 @@
 
 ## 1) Snabbstatus
 
-- Senast uppdaterad: 2026-11-30
+- Senast uppdaterad: 2026-12-07
 - Övergripande mål: CrossFit-app på Vercel med Supabase (pass, timer, logg, mål).
-- Nuvarande läge: #020 och #021 loggade. #022 (Helen-skalat) hoppad över. Nästa är #023 (OHS + Hang Power Snatch, ingen metcon).
+- Nuvarande läge: Block 6 klart (#020–#021 och #023–#024 loggade, #022 hoppad). Block 7 (#025–#029) ligger planerat.
 - Nästa steg:
-  - Kör #023.
+  - Kör #025 (Hang Power Clean mot 45 + Push Press, ingen metcon).
 
 ## 2) Miljö och kontext
 
@@ -18,6 +18,13 @@
 - Utrustning: skivstång + vikter, KB 20 kg, DB 15 kg, AbMat, hopprep (sätts i appen under Profil)
 
 ## 3) Genomfört
+
+### 2026-12-07 - Block 7 planerat (#025–#029)
+
+- Block 6 är loggat: #023 teknik (RPE 4, HPS 30 inte 35, uppvärmningen räckte inte för lederna), #024 For Time 4:43 (Thruster @ 30 lätt, push-ups tog tiden, FS kvar på 50). #020 Deadlift 70 kg, chipper 2:45. #021 AMRAP 9 varv, RPE 8.
+- Nytt block, 1 pass/vecka, från logg + preferenser (ingen hopprep, inga 2,5-skivor, korta block, teknik/styrka före flås, sit-ups undviks). Uppläggen varierar: styrka, WOD, teknik+press, deadlift-våg, styrka+kort WOD.
+- Inspiration CrossFit.com: 261123 (oly, nybörjare håller tekniken), 261205/261118 (fallande reps, tyngre stång), 261202 (arbetsset som räknas), 261117 (tunga front squat-tripplar).
+- #025 clean-styrka utan metcon. #026 For Time 12-9-6 HPC med stigande vikt. #027 snatch med längre ledprep + Shoulder Press. #028 två deadlift-vågor till 70, ingen metcon. #029 Front Squat @ 55 + Thruster @ 35.
 
 ### 2026-11-30 - Pass #022 hoppad över
 
