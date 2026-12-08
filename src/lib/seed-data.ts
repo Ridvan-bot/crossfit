@@ -1326,9 +1326,9 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
     pass_number: 26,
     scheduled_date: "2026-12-18",
     status: "planned",
-    equipment_notes: "Stång · KB 20 · ingen hopprep",
+    equipment_notes: "Stång · DB 15 · ingen hopprep",
     notes:
-      "Block 7 vecka 2 – WOD-dag. 12-9-6 med stigande vikt, från CrossFit.com 261205/261118, skalat hemma utan löpning, box, rig eller hopprep. Push-up bara 6/rond så de inte stjäl passet som i #021 (RPE 8) och #024.",
+      "Block 7 vecka 2 – WOD-dag. 12-9-6 med stigande vikt, från CrossFit.com 261205/261118, skalat hemma utan löpning, box, rig eller hopprep. Dumbbell Snatch växelvis med en hantel 15 kg i stället för KB Swing. Push-up bara 6/rond så de inte stjäl passet som i #021 (RPE 8) och #024.",
     sections: [
       {
         kind: "warmup",
@@ -1337,7 +1337,7 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
         estimated_minutes_min: 8,
         estimated_minutes_max: 8,
         coaching_tip:
-          "WOD-dag. Ingen hopprep. Höj pulsen utan att trötta ut — sen 1–2 lätta set Hang Power Clean @ 30 och några KB Swing.",
+          "WOD-dag. Ingen hopprep. Höj pulsen utan att trötta ut — sen 1–2 lätta set Hang Power Clean @ 30 och några Dumbbell Snatch.",
         movements: [
           { name: "Rask marsch", detail: "90 sek / varv" },
           { name: "Bear Crawl", detail: "8 steg fram + 8 bak / varv" },
@@ -1348,12 +1348,12 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
       {
         kind: "metcon",
         label: "WOD",
-        format_label: "FOR TIME · 12-9-6 HPC · 30/35/40 KG · MAX 12 MIN:",
+        format_label: "FOR TIME · 12-9-6 HPC · 30/35/40 KG · DB SNATCH · MAX 12 MIN:",
         estimated_minutes_min: 12,
         estimated_minutes_max: 12,
         timer_preset_sec: 720,
         coaching_tip:
-          "12 Hang Power Clean @ 30 + 12 KB Swing + 6 Push-up, sen 9 @ 35 + 9 swing + 6 Push-up, sen 6 @ 40 + 6 swing + 6 Push-up. Bryt 40 i dubblar, inte singles. Push-up i ett set. Sikta under 10 min. Logga tid.",
+          "12 Hang Power Clean @ 30 + 12 Dumbbell Snatch växelvis + 6 Push-up, sen 9 @ 35 + 9 snatch + 6 Push-up, sen 6 @ 40 + 6 snatch + 6 Push-up. En hantel, byt arm. Bryt 40 i dubblar, inte singles. Push-up i ett set. Sikta under 10 min. Logga tid.",
         movements: [
           {
             name: "Hang Power Clean",
@@ -1361,9 +1361,9 @@ export const SEED_WORKOUTS: SeedWorkout[] = [
             suggested_weight_kg: 40,
           },
           {
-            name: "Kettlebell Swing",
-            detail: "12, sen 9, sen 6 rysk",
-            suggested_weight_kg: 20,
+            name: "Dumbbell Snatch",
+            detail: "12, sen 9, sen 6 växelvis",
+            suggested_weight_kg: 15,
           },
           { name: "Push-up", detail: "6 varje rond" },
         ],
