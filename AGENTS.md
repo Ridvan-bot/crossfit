@@ -20,6 +20,13 @@
      (tom stång, classic CF, clean, snatch, hinge, engine). Inte samma varje pass.
      Ingen hopprep. Specifik förberedelse av dagens tunga lyft hör hemma i arbetspasset.
      Mall: CrossFit Journal warmup (stretch / squat / core / hinge / press), skalad hemma.
+   - **Stångprep:** när dagen har stång, lägg en egen del *före* belastningen: strikta lyft
+     (långsam deadlift, pausad squat, strikt press, lätt teknikvikt). Den ska vara ett
+     arbetspass på tavlan. Tavlan startar efter uppvärmningen, så en rad "tom stång"
+     inuti warmup syns inte när passet öppnas.
+   - **Tid:** ett pass med uppvärmning plus en prioritet ska landa runt 40 minuter.
+     Få set som är klara på 20 minuter är för kort. Längden kommer av stångpreppen
+     plus fler arbetsset eller en längre klocka, fortfarande med en prioritet.
    - **Variera upplägget:** kör inte teknik + styrka + metcon varje pass. Dagen har en prioritet
      (styrka/oly, teknik, WOD, EMOM). Tvådelat (skill+WOD eller styrka+WOD) ibland, inte som mall.
      Mallar: `SESSION_LAYOUTS` i `src/lib/session-layout.ts`.
