@@ -2,7 +2,7 @@
 
 ## 1) Snabbstatus
 
-- Senast uppdaterad: 2026-12-07
+- Senast uppdaterad: 2026-12-08
 - Övergripande mål: CrossFit-app på Vercel med Supabase (pass, timer, logg, mål).
 - Nuvarande läge: Block 6 klart (#020–#021 och #023–#024 loggade, #022 hoppad). Block 7 (#025–#029) ligger planerat.
 - Nästa steg:
@@ -18,6 +18,10 @@
 - Utrustning: skivstång + vikter, KB 20 kg, DB 15 kg, AbMat, hopprep (sätts i appen under Profil)
 
 ## 3) Genomfört
+
+### 2026-12-08 - #026 Dumbbell Snatch i stället för KB Swing
+
+- Samma 12-9-6. En hantel 15 kg, växelvis. Hang Power Clean och 6 Push-up per rond är oförändrade.
 
 ### 2026-12-07 - Block 7 planerat (#025–#029)
 
