@@ -4,9 +4,9 @@
 
 - Senast uppdaterad: 2026-12-08
 - Övergripande mål: CrossFit-app på Vercel med Supabase (pass, timer, logg, mål).
-- Nuvarande läge: Block 6 klart (#020–#021 och #023–#024 loggade, #022 hoppad). Block 7 (#025–#029) ligger planerat.
+- Nuvarande läge: #025 och #026 loggade. #025 klar på cirka 20 min, RPE 2, Hang Power Clean upp till 50 kg. #026 For Time 5:26, RPE 3. #027–#029 är förlängda.
 - Nästa steg:
-  - Kör #025 (Hang Power Clean mot 45 + Push Press, ingen metcon).
+  - Kör #027 (snatch med stångprep, mer set).
 
 ## 2) Miljö och kontext
 
@@ -18,6 +18,12 @@
 - Utrustning: skivstång + vikter, KB 20 kg, DB 15 kg, AbMat, hopprep (sätts i appen under Profil)
 
 ## 3) Genomfört
+
+### 2026-12-08 - Stångprep och längre pass (#025–#029)
+
+- #025 (RPE 2, cirka 20 min, Hang Power Clean 40 och 50, Push Press 40) och #026 (5:26, RPE 3, Hang Power Clean 50) är redan körda och lämnas orörda.
+- Uppvärmningen räckte inte som stångprep: tavlan öppnar på första delen efter warmup, så en rad "tom stång" syns inte när passet startar. #027–#029 får en egen Stångprep med strikta lyft.
+- Mål är runt 40 min. #027 har mer teknikvolym, #028 en backoff efter vågorna, #029 mer front squat och en AMRAP 15 så WOD:en inte är över på fem minuter.
 
 ### 2026-12-08 - #026 Dumbbell Snatch i stället för KB Swing
 

@@ -8,7 +8,9 @@
  * Uppvärmning: flera teman (inte samma varje pass). Mall från CrossFit Journal
  * 2003 / "The CrossFit Warm-Up" (Rochet, 2025) — skala till hemmautrustning,
  * ingen hopprep. Specifik förberedelse av dagens tunga lyft hör fortfarande
- * hemma i arbetspasset.
+ * hemma i arbetspasset, som en egen stångprep (strikta lyft) före belastningen.
+ * Tavlan startar på första delen efter warmup, så preppen måste ligga där.
+ * Ett pass med bara warmup + en prioritet ska ta runt 40 min, inte 20.
  *
  * Källor:
  * - Glassman, "A Theoretical Template for CrossFit’s Programming"
